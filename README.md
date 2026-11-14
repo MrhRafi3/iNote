@@ -38,16 +38,6 @@ Whether you're writing down a quick idea or keeping track of important informati
 | Dart | Application logic |
 | Git & GitHub | Version control |
 
-## 📸 Screenshots
-
-<!-- Add your app screenshots here -->
-
-<div align="center">
-
-_Add screenshots of the iNote application to showcase its interface._
-
-</div>
-
 ## ⚙️ Getting Started
 
 Follow these steps to run iNote locally.

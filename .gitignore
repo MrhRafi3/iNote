@@ -27,3 +27,8 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# Android signing secrets
+android/key.properties
+*.jks
+*.keystore

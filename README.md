@@ -22,13 +22,12 @@ Whether you're writing down a quick idea or keeping track of important informati
 
 ## 🚀 Features
 
-- 📝 **Quick Note Taking** — Capture thoughts and information conveniently.
-- 🎨 **Clean UI** — A modern interface designed for a comfortable user experience.
-- 📱 **Responsive Experience** — Built with Flutter for mobile devices.
-- ⚡ **Smooth Interactions** — Focused on a fluid and intuitive experience.
-- 🛠️ **Flutter Powered** — Cross-platform development with a single codebase.
-
-*Note: Update this list to match the features currently implemented in the app.*
+- 📝 **Rich-Text & Checklist Notes** — Create formatted notes and interactive checklists with ease.
+- 📁 **Folders & Favorites** — Organize notes into folders, mark favorites, and pin important notes.
+- 🗂️ **Archive & Trash** — Safely archive notes or restore/permanently delete them from trash.
+- 🔍 **Instant Search & Highlighting** — Quickly find notes with live text highlighting.
+- 🎨 **Color-Coded Notes & Themes** — Customize note colors and switch between light and dark themes.
+- 💾 **JSON Backup & Restore** — Export and import your notes via JSON backups.
 
 ## 🛠️ Tech Stack
 
@@ -54,13 +53,13 @@ Follow these steps to run iNote locally.
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/MrhRafi3/iNote.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd YOUR_PROJECT_FOLDER
+cd iNote
 ```
 
 **3. Install dependencies**
@@ -74,6 +73,10 @@ flutter pub get
 ```bash
 flutter run
 ```
+
+### Android Release Signing
+
+Production Android builds (`flutter build apk --release` / `flutter build appbundle --release`) require a local `android/key.properties` file (git-ignored) containing `storePassword`, `keyPassword`, `keyAlias`, and `storeFile`. No signing secrets or keystore files are stored in this repository.
 
 ## 📂 Project Structure
 
@@ -108,7 +111,7 @@ Flutter App Developer | Mobile UI Engineer
 
 ## 📄 License
 
-Choose a license that matches how you want others to use this project. If you intend to make the project open source, consider adding an MIT License.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
